@@ -1,0 +1,6 @@
+{
+  "name": "避けない弾幕シューティング『No-Dodge Invincible』",
+  "description": "あえて敵の攻撃を避けないことで成長する斬新なシステム！敵からの攻撃で経験値を稼ぎ、回復アイテムで体力を限界突破させ、無敵感を味わいながら敵を殲滅する射撃弾幕ゲーム。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
